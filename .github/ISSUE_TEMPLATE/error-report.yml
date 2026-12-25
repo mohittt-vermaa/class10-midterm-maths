@@ -1,0 +1,40 @@
+name: Maths error report
+description: Report a wrong question, answer, or solution step
+title: "[Maths] Chapter __, Q__: "
+labels:
+  - correction
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for checking the working. Please include enough detail for the
+        correction to be verified without guessing.
+  - type: input
+    id: location
+    attributes:
+      label: Chapter and question
+      description: For example, Chapter 4, Section D, Q11.
+      placeholder: Chapter __, Section __, Q__
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What looks wrong?
+      description: Quote the exact step or answer that needs correction.
+    validations:
+      required: true
+  - type: textarea
+    id: correction
+    attributes:
+      label: Corrected working
+      description: Show the full corrected steps, not only the final answer.
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Source or reasoning
+      description: NCERT exercise, textbook reference, or the mathematical reasoning behind the correction.
+    validations:
+      required: false
