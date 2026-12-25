@@ -16,6 +16,18 @@
 | 6. Coordinate Geometry | ~14 marks |
 | **Total** | **80 marks** |
 
+## Contents
+
+| Chapter | Questions | Solutions |
+| --- | --- | --- |
+| 1. Real Numbers | [Open](#chapter-1-real-numbers) | [Solutions](SOLUTIONS_CBSE_Board_Type.md#chapter-1-real-numbers) |
+| 2. Polynomials | [Open](#chapter-2-polynomials) | [Solutions](SOLUTIONS_CBSE_Board_Type.md#chapter-2-polynomials) |
+| 3. Pair of Linear Equations in Two Variables | [Open](#chapter-3-pair-of-linear-equations-in-two-variables) | [Solutions](SOLUTIONS_CBSE_Board_Type.md#chapter-3-pair-of-linear-equations-in-two-variables) |
+| 4. Quadratic Equations | [Open](#chapter-4-quadratic-equations) | [Solutions](SOLUTIONS_CBSE_Board_Type.md#chapter-4-quadratic-equations) |
+| 5. Arithmetic Progressions | [Open](#chapter-5-arithmetic-progressions) | [Solutions](SOLUTIONS_CBSE_Board_Type.md#chapter-5-arithmetic-progressions) |
+| 6. Coordinate Geometry | [Open](#chapter-6-coordinate-geometry) | [Solutions](SOLUTIONS_CBSE_Board_Type.md#chapter-6-coordinate-geometry) |
+| Exam tips | [Open](#exam-tips-for-scoring-full-marks) | [Final checklist](SOLUTIONS_CBSE_Board_Type.md#-final-cbse-answer-writing-checklist) |
+
 ---
 
 ## Chapter 1: Real Numbers
@@ -40,6 +52,8 @@
 ### Section D (4 marks)
 10. Find the greatest number which divides 615 and 963, leaving remainder 6 in each case. `[Ans: HCF(609, 957) = 87]`
 11. Find the least number which, when divided by 12, 15, 20 and 27, leaves remainder 7 in each case. `[Ans: LCM(12,15,20,27)=540, so 547]`
+
+[↑ Contents](#contents) · [README](README.md)
 
 ---
 
@@ -66,6 +80,8 @@
 10. On dividing x⁴ − 6x³ + 16x² − 25x + 10 by x² − 2x + k, the remainder comes out to be x + a. Find k and a. *(NCERT classic — very important)* `[Ans: k = 5, a = −5]`
 11. If α, β are zeroes of x² − 5x + 6, form a quadratic polynomial whose zeroes are α + 1/β and β + 1/α. `[Ans: 6x² − 35x + 49]`
 
+[↑ Contents](#contents) · [README](README.md)
+
 ---
 
 ## Chapter 3: Pair of Linear Equations in Two Variables
@@ -90,6 +106,8 @@
 9. Solve graphically: x − y + 1 = 0 and 3x + 2y − 12 = 0. Also find the coordinates of the vertices of the triangle formed by these lines and the x-axis. `[Ans: Solution (2, 3); vertices (−1, 0), (2, 3), (4, 0)]`
 10. A train covers a distance at a uniform speed. If the train had been 10 km/h faster, it would have taken 2 hours less; if 10 km/h slower, it would have taken 3 hours more. Find the distance. `[Ans: 600 km]`
 11. A boat goes 30 km upstream and 44 km downstream in 10 hours; it can go 40 km upstream and 55 km downstream in 13 hours. Find the speed of the boat in still water and the speed of the stream. `[Ans: Boat 8 km/h, stream 3 km/h]`
+
+[↑ Contents](#contents) · [README](README.md)
 
 ---
 
@@ -118,6 +136,8 @@
 12. A motorboat whose speed is 18 km/h in still water takes 1 hour more to go 24 km upstream than to return downstream. Find the speed of the stream. `[Ans: 6 km/h]`
 13. Find two consecutive positive even integers whose squares add up to 340. `[Ans: 12 and 14]`
 
+[↑ Contents](#contents) · [README](README.md)
+
 ---
 
 ## Chapter 5: Arithmetic Progressions
@@ -145,6 +165,8 @@
 12. If the ratio of the sums of n terms of two APs is (7n + 1) : (4n + 27), find the ratio of their 9th terms. `[Ans: 24 : 19]`
 13. Which is the first negative term of the AP: 121, 117, 113, …? `[Ans: 32nd term]`
 14. Find the sum of the first 40 positive integers divisible by 6. `[Ans: 4920]`
+
+[↑ Contents](#contents) · [README](README.md)
 
 ---
 
@@ -183,3 +205,5 @@
 - Attempt questions in the order: Ch 1 → Ch 6 (short, sure marks) if you feel nervous; otherwise follow the paper order. Do the 4-markers with the questions you are most confident in first.
 
 *All answers in [brackets] are for self-checking — show complete working in the exam. Full stepwise solutions: see [`SOLUTIONS_CBSE_Board_Type.md`](SOLUTIONS_CBSE_Board_Type.md).*
+
+[↑ Contents](#contents) · [README](README.md)

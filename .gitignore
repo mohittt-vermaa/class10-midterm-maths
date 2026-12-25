@@ -1,4 +1,4 @@
-# OS generated files
+# Operating-system files
 .DS_Store
 Thumbs.db
 desktop.ini
@@ -7,3 +7,9 @@ desktop.ini
 .vscode/
 .idea/
 *.swp
+*~
+
+# Local tooling output
+__pycache__/
+*.py[cod]
+.lycheecache
