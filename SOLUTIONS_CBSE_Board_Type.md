@@ -1,13 +1,25 @@
 # ✍️ CBSE Board-Type Stepwise Solutions
-## Class 10 Maths Mid-Term (Chapters 1–6) | For CBSE Students
+**Class 10 Maths Mid-Term (Chapters 1–6) | For CBSE Students**
 
 > **How to write answers in CBSE boards:** marking is **step-wise** — each correct step earns marks even if the final answer is wrong. In every solution below, marks for each step are shown in **[brackets]**. Always: *let/assume → form equations → solve → conclude in words → box the answer.*
 
+## Contents
+
+| Chapter | Solutions | Questions |
+| --- | --- | --- |
+| 1. Real Numbers | [Open](#chapter-1-real-numbers) | [Questions](Class10_Midterm_Expected_Questions_Maths.md#chapter-1-real-numbers) |
+| 2. Polynomials | [Open](#chapter-2-polynomials) | [Questions](Class10_Midterm_Expected_Questions_Maths.md#chapter-2-polynomials) |
+| 3. Pair of Linear Equations in Two Variables | [Open](#chapter-3-pair-of-linear-equations-in-two-variables) | [Questions](Class10_Midterm_Expected_Questions_Maths.md#chapter-3-pair-of-linear-equations-in-two-variables) |
+| 4. Quadratic Equations | [Open](#chapter-4-quadratic-equations) | [Questions](Class10_Midterm_Expected_Questions_Maths.md#chapter-4-quadratic-equations) |
+| 5. Arithmetic Progressions | [Open](#chapter-5-arithmetic-progressions) | [Questions](Class10_Midterm_Expected_Questions_Maths.md#chapter-5-arithmetic-progressions) |
+| 6. Coordinate Geometry | [Open](#chapter-6-coordinate-geometry) | [Questions](Class10_Midterm_Expected_Questions_Maths.md#chapter-6-coordinate-geometry) |
+| Final checklist | [Open](#-final-cbse-answer-writing-checklist) | [Exam tips](Class10_Midterm_Expected_Questions_Maths.md#exam-tips-for-scoring-full-marks) |
+
 ---
 
-# Chapter 1: Real Numbers
+## Chapter 1: Real Numbers
 
-## Section A
+### Section A
 
 **Q1. Express 140 as a product of its prime factors.** (1 mark)
 
@@ -36,7 +48,7 @@ No. For 6ⁿ to end with 0, it must be divisible by 10 = 2 × 5, i.e., 5 must oc
 But 6ⁿ = (2 × 3)ⁿ = 2ⁿ × 3ⁿ contains only the primes 2 and 3, never 5.
 By the uniqueness part of the Fundamental Theorem of Arithmetic, **no such n exists.** ✓
 
-## Section B
+### Section B
 
 **Q5. Find the HCF of 96 and 404 by prime factorisation, then find their LCM.** (2 marks)
 
@@ -55,7 +67,7 @@ But 6ⁿ = 2ⁿ × 3ⁿ — its factorisation contains only 2 and 3.
 This contradicts the uniqueness of the Fundamental Theorem of Arithmetic.
 Hence our assumption is wrong; **6ⁿ never ends with digit 0.** … ½ ✓
 
-## Section C
+### Section C
 
 **Q7. Prove that √5 is irrational.** (3 marks)
 
@@ -89,7 +101,7 @@ HCF × LCM = 3 × 60 = 180 = 12 × 15 ✓ Verified … ½
 
 **Q10/Q11 (Section D) follow below.**
 
-## Section D
+### Section D
 
 **Q10. Find the greatest number which divides 615 and 963, leaving remainder 6 in each case.** (4 marks)
 
@@ -112,11 +124,13 @@ Required number = LCM(12, 15, 20, 27) + 7 … ½
 LCM = 2² × 3³ × 5 = 4 × 27 × 5 = 540 … 1
 ∴ Required number = 540 + 7 = **547** … ½ ✓
 
+[↑ Contents](#contents) · [README](README.md)
+
 ---
 
-# Chapter 2: Polynomials
+## Chapter 2: Polynomials
 
-## Section A
+### Section A
 
 **Q1. If one zero of x² + 3x + k is 2, find k.** (1 mark)
 
@@ -139,7 +153,7 @@ Equal zeroes ⇒ D = b² − 4ac = 0 ⇒ 4ac = b² ≥ 0 ⇒ ac > 0 (since c ≠
 **Solution:**
 x² − 3 = 0 ⇒ x² = 3 ⇒ **x = ±√3** ✓
 
-## Section B
+### Section B
 
 **Q5. Find the zeroes of 6x² − 7x − 3 and verify the relationship between zeroes and coefficients.** (2 marks)
 
@@ -159,7 +173,7 @@ Product of zeroes P = (1/4)(−1) = −1/4 … ½
 Polynomial = k[x² − Sx + P] = x² + 3x/4 − 1/4
 Multiplying by 4: **4x² + 3x − 1** … 1 ✓
 
-## Section C
+### Section C
 
 **Q7. If α, β are zeroes of x² − 4x + 1, find (i) 1/α + 1/β (ii) α² + β² (iii) 1/α² + 1/β².** (3 marks)
 
@@ -186,7 +200,7 @@ Step 2: −3x² ÷ x² = −3 → −3(x² − 2) = −3x² + 6; subtracting: (�
 Degree of 7x − 9 (degree 1) < degree of divisor (degree 2), so we stop. … ½
 ∴ **Quotient = x − 3, Remainder = 7x − 9** … 1 ✓
 
-## Section D
+### Section D
 
 **Q10. On dividing x⁴ − 6x³ + 16x² − 25x + 10 by x² − 2x + k, the remainder is x + a. Find k and a.** (4 marks)
 
@@ -212,11 +226,13 @@ Product of new zeroes = (α + 1/β)(β + 1/α) = αβ + 1 + 1 + 1/(αβ)
 Required polynomial = x² − (sum)x + product = x² − 35x/6 + 49/6 … ½
 Multiplying by 6: **6x² − 35x + 49** … ½ ✓
 
+[↑ Contents](#contents) · [README](README.md)
+
 ---
 
-# Chapter 3: Pair of Linear Equations in Two Variables
+## Chapter 3: Pair of Linear Equations in Two Variables
 
-## Section A
+### Section A
 
 **Q1. Condition for unique solution of a₁x + b₁y + c₁ = 0 and a₂x + b₂y + c₂ = 0.** (1 mark)
 
@@ -232,7 +248,7 @@ All three ratios are equal ⇒ **infinitely many solutions** (the two equations 
 
 **Solution:** k = 2(2) + 3(3) = 4 + 9 = **13** ✓
 
-## Section B
+### Section B
 
 **Q4. Solve x + y = 5 and 2x − 3y = 4 by elimination. If y = mx + 3 is also satisfied, find m.** (2 marks)
 
@@ -253,7 +269,7 @@ No solution ⟺ a₁/a₂ = b₁/b₂ ≠ c₁/c₂ … ½
 Check the ≠ part: with k = 2, a₁/a₂ = 3/3 = 1, but c₁/c₂ = 1/(2k + 1) = 1/5 ≠ 1 ✓
 ∴ k = 2 gives **no solution.** … 1 ✓
 
-## Section C
+### Section C
 
 **Q6. Determine a and b for which 2x + 3y = 7 and (a − b)x + (a + b)y = 3a + b − 2 has infinitely many solutions.** (3 marks)
 
@@ -287,7 +303,7 @@ From (i): 3 − y = −2 ⇒ y = 5 … ½
 ∴ **The fraction is 3/5.**
 (Check: (3+1)/(5−1) = 1 ✓; 3/(5+1) = 1/2 ✓) … ½
 
-## Section D
+### Section D
 
 **Q9. Solve graphically: x − y + 1 = 0 and 3x + 2y − 12 = 0. Find the vertices of the triangle formed with the x-axis.** (4 marks)
 
@@ -331,11 +347,13 @@ From (iii): 30u + 4 = 10 ⇒ u = 1/5 ⇒ x = 5 … ½
 Speed of boat in still water = (downstream + upstream)/2 = (11 + 5)/2 = **8 km/h** … ½
 Speed of stream = (downstream − upstream)/2 = (11 − 5)/2 = **3 km/h** … ½ ✓
 
+[↑ Contents](#contents) · [README](README.md)
+
 ---
 
-# Chapter 4: Quadratic Equations
+## Chapter 4: Quadratic Equations
 
-## Section A
+### Section A
 
 **Q1. If x = 3 is a root of kx² − 7x + 12 = 0, find k.** (1 mark)
 
@@ -349,7 +367,7 @@ Speed of stream = (downstream − upstream)/2 = (11 − 5)/2 = **3 km/h** … ½
 
 **Solution:** Equal roots ⇒ D = 0 ⇒ (2)² − 4(1)(c) = 0 ⇒ 4 − 4c = 0 ⇒ **c = 1** ✓
 
-## Section B
+### Section B
 
 **Q4. Solve by factorisation: x² − 3x − 10 = 0.** (2 marks)
 
@@ -376,7 +394,7 @@ x(√2x + 5) + √2(√2x + 5) = 0 ⇒ (√2x + 5)(x + √2) = 0 … ½
 ⇒ x = −5/√2 or x = −√2
 ∴ **x = −5/√2, −√2** … 1 ✓
 
-## Section C
+### Section C
 
 **Q7. Solve 2x² − 7x + 3 = 0 by the quadratic formula / factorisation.** (3 marks)
 
@@ -418,7 +436,7 @@ Now x and y are the roots of t² − (sum)t + (product) = 0 ⇒ t² − 15t + 50
 ⇒ t = 10 or t = 5 … ½
 ∴ **The numbers are 5 and 10.** (Check: 1/5 + 1/10 = 3/10 ✓) … ½
 
-## Section D
+### Section D
 
 **Q11. A train travels 360 km at a uniform speed. If the speed had been 5 km/h more, it would have taken 1 hour less. Find the speed.** (4 marks)
 
@@ -460,11 +478,13 @@ x² + (x + 2)² = 340 ⇒ 2x² + 4x + 4 = 340 … ½
 ∴ **The integers are 12 and 14.** … ½
 (Check: 144 + 196 = 340 ✓) … 1
 
+[↑ Contents](#contents) · [README](README.md)
+
 ---
 
-# Chapter 5: Arithmetic Progressions
+## Chapter 5: Arithmetic Progressions
 
-## Section A
+### Section A
 
 **Q1. Find the 10th term of the AP: 2, 7, 12, …** (1 mark)
 
@@ -478,7 +498,7 @@ x² + (x + 2)² = 340 ⇒ 2x² + 4x + 4 = 340 … ½
 
 **Solution:** a = 21, d = 21. 21 + (n − 1)21 = 420 ⇒ (n − 1) = 19 ⇒ n = **20 (20th term)** ✓
 
-## Section B
+### Section B
 
 **Q4. Which term of the AP: 3, 8, 13, 18, … is 78?** (2 marks)
 
@@ -504,7 +524,7 @@ aₙ = 99 ⇒ 12 + (n − 1)3 = 99 ⇒ (n − 1) = 87/3 = 29 … ½
 ⇒ n = 30
 ∴ **There are 30 two-digit numbers divisible by 3.** … 1 ✓
 
-## Section C
+### Section C
 
 **Q7. Find the sum of the first 15 multiples of 8.** (3 marks)
 
@@ -538,7 +558,7 @@ The nth term from the end = l − (n − 1)d … ½
 20th term from the end = 253 − (20 − 1)(5) = 253 − 95 = **158** … 1½
 ∴ The 20th term from the end is 158. … ½ ✓
 
-## Section D
+### Section D
 
 **Q11. If m times the mth term of an AP equals n times its nth term, prove that the (m + n)th term is 0.** (4 marks)
 
@@ -588,11 +608,13 @@ S₄₀ = 40/2 [2(6) + 39(6)] = 20[12 + 234] = 20 × 246 … 1
 = **4920** … 1
 ∴ The required sum is 4920. … ½ ✓
 
+[↑ Contents](#contents) · [README](README.md)
+
 ---
 
-# Chapter 6: Coordinate Geometry
+## Chapter 6: Coordinate Geometry
 
-## Section A
+### Section A
 
 **Q1. Find the distance of (−6, 8) from the origin.** (1 mark)
 
@@ -606,7 +628,7 @@ S₄₀ = 40/2 [2(6) + 39(6)] = 20[12 + 234] = 20 × 246 … 1
 
 **Solution:** Distance from x-axis = |y| = **4 units**; distance from y-axis = |x| = **3 units** ✓
 
-## Section B
+### Section B
 
 **Q4. Find the point on the x-axis equidistant from (2, −5) and (−2, 9).** (2 marks)
 
@@ -625,7 +647,7 @@ PQ² = 100 ⇒ (10 − 2)² + (y + 3)² = 100 … ½
 ⇒ y + 3 = ±6 ⇒ y = 3 or y = −9
 ∴ **y = 3 or −9** … ½ ✓
 
-## Section C
+### Section C
 
 **Q6. Find the point dividing the segment joining (−1, 7) and (4, −3) in the ratio 2 : 3.** (3 marks)
 
@@ -666,7 +688,7 @@ PA² = PB²: … ½
 ⇒ (k − 1)(k − 5) = 0 … ½
 ∴ **k = 1 or k = 5** … ½ ✓
 
-## Section D
+### Section D
 
 **Q10. If (1, 2), (4, y), (x, 6) and (3, 5) are vertices of a parallelogram in order, find x and y.** (4 marks)
 
@@ -715,3 +737,5 @@ two sides are equal.
 - ✅ Verify where possible (substitute back) — examiners reward it
 
 *Prepared for CBSE Class 10 students — best of luck for your mid-term! 🎯*
+
+[↑ Contents](#contents) · [README](README.md)
